@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mypy i app"
+version = "0.1.0"
+description = "Minimal iOS app built with Python + Toga"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Your Name", email = "you@example.com"}]
+license = {text = "MIT"}
+
+[tool.briefcase]
+project_name = "MyPyIApp"
+formal_name = "MyPyIApp"
+bundle = "com.example.mypyiapp"
+version = "0.1.0"
+description = "Minimal iOS app built with Python + Toga"
+requires = ["toga"]
+
+[tool.briefcase.app.mypyiapp]
+formal_name = "MyPyIApp"
+bundle = "com.example.mypyiapp"
+version = "0.1.0"
+description = "Minimal iOS app built with Python + Toga"
+sources = ["src/mypyiapp"]
+requires = ["toga"]
